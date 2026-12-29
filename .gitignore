@@ -1,0 +1,27 @@
+# Compiled Java files
+*.class
+
+# Build directories
+bin/
+freshbin/
+out/
+
+# External libraries
+lib/
+*.jar
+
+# VS Code settings
+.vscode/
+
+# Environment variables
+.env
+
+# Database credentials
+db.properties
+
+# Log files
+*.log
+
+# Operating system files
+.DS_Store
+Thumbs.db

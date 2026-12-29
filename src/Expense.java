@@ -13,6 +13,14 @@ public class Expense{
         this.description = description;
         this.dateTime = LocalDateTime.now();
     }
+    public Expense(int id, String category, BigDecimal amount,
+               String description, LocalDateTime dateTime) {
+        this.id = id;
+        this.category = category;
+        this.amount = amount;
+        this.description = description;
+        this.dateTime = dateTime;
+    }
     public int getId(){
         return id;
     }
